@@ -1,0 +1,9 @@
+{
+  "search_paths": [
+    "C:/Users/SongJaewon/.gemini/antigravity-ide/scratch/DocuAgent",
+    "C:/Users/SongJaewon/.gemini/antigravity-ide/scratch/DocuAgent/.venv/Lib/site-packages",
+    "C:/Users/SongJaewon/anaconda3/Lib/site-packages"
+  ],
+  "python_path": "C:/Users/SongJaewon/.gemini/antigravity-ide/scratch/DocuAgent/.venv/Scripts/python.exe",
+  "disable_missing_imports": true
+}

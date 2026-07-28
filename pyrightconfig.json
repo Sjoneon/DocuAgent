@@ -1,0 +1,9 @@
+{
+  "venvPath": "C:/Users/SongJaewon/.gemini/antigravity-ide/scratch/DocuAgent",
+  "venv": ".venv",
+  "extraPaths": [
+    "C:/Users/SongJaewon/.gemini/antigravity-ide/scratch/DocuAgent/.venv/Lib/site-packages",
+    "C:/Users/SongJaewon/anaconda3/Lib/site-packages"
+  ],
+  "reportMissingImports": "none"
+}
